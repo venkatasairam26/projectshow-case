@@ -1,0 +1,11 @@
+.home {
+  height: 100vh;
+}
+.projects-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
